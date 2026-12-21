@@ -1,6 +1,7 @@
 import unittest
 
 from rada_intelligence.events import (
+    build_bill_registration_event,
     event_digest,
     extract_plenary_events,
 )
@@ -50,6 +51,7 @@ class PlenaryNormalizationTests(unittest.TestCase):
         self.assertEqual(event["question_id"], "202612211")
         self.assertEqual(event["results"][0]["for"], "250")
         self.assertEqual(event["results"][0]["result_by_name_count"], "1")
+        self.assertIn("result_by_name_hash", event["results"][0])
         self.assertTrue(event["source_url"].endswith("example.json"))
 
     def test_event_digest_is_stable(self):
@@ -66,6 +68,28 @@ class PlenaryNormalizationTests(unittest.TestCase):
             "event_id": "test:1",
         }
         self.assertEqual(event_digest(event), event_digest(reversed_event))
+
+
+class RegistrationNormalizationTests(unittest.TestCase):
+    def test_law_and_other_documents_are_distinguished(self):
+        bill = build_bill_registration_event(
+            {"number": "12345", "card_url": "https://itd.rada.gov.ua/card"},
+            {
+                "number": "12345",
+                "title": "Проєкт Закону про тест",
+                "date": "21.12.2026",
+            },
+        )
+        other = build_bill_registration_event(
+            {"number": "12346", "card_url": "https://itd.rada.gov.ua/card2"},
+            {
+                "number": "12346",
+                "title": "Проєкт Постанови про тест",
+                "date": "21.12.2026",
+            },
+        )
+        self.assertEqual(bill["kind"], "bill_registration")
+        self.assertEqual(other["kind"], "document_registration")
 
 
 class ChangeDetectionTests(unittest.TestCase):
@@ -91,6 +115,18 @@ class ChangeDetectionTests(unittest.TestCase):
             emit_notifications=False,
         )
         self.assertEqual((new_count, changed_count), (1, 0))
+        self.assertEqual(self.state["pending_notifications"], [])
+
+    def test_unchanged_record_does_not_mutate_state(self):
+        apply_observations(self.state, [self.event], emit_notifications=False)
+        before = self.state["records"]["zpr:1"].copy()
+        new_count, changed_count = apply_observations(
+            self.state,
+            [self.event],
+            emit_notifications=True,
+        )
+        self.assertEqual((new_count, changed_count), (0, 0))
+        self.assertEqual(self.state["records"]["zpr:1"], before)
         self.assertEqual(self.state["pending_notifications"], [])
 
     def test_new_and_changed_records_are_queued_once(self):

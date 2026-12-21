@@ -69,11 +69,6 @@ def render_notification(notification: dict[str, Any]) -> str:
                 fields.append(f"поіменних записів: {result['result_by_name_count']}")
             if fields:
                 lines.append("<b>Результат у джерелі:</b> " + _safe("; ".join(fields), 500))
-            if result.get("result_by_name_hash"):
-                lines.append(
-                    "<b>Контрольний відбиток поіменних результатів:</b> "
-                    + _safe(result["result_by_name_hash"], 30)
-                )
     elif event.get("description"):
         lines.append(_safe(event["description"], 800))
 

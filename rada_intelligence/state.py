@@ -26,7 +26,6 @@ def load_state(path: str | Path) -> dict[str, Any]:
     state_path = Path(path)
     if not state_path.exists():
         return json.loads(json.dumps(DEFAULT_STATE))
-
     try:
         with state_path.open("r", encoding="utf-8") as file:
             loaded = json.load(file)
@@ -34,10 +33,15 @@ def load_state(path: str | Path) -> dict[str, Any]:
             raise ValueError("State root must be a JSON object")
         for key, value in DEFAULT_STATE.items():
             loaded.setdefault(key, json.loads(json.dumps(value)))
-        if not isinstance(loaded.get("records"), dict):
-            loaded["records"] = {}
-        if not isinstance(loaded.get("pending_notifications"), list):
-            loaded["pending_notifications"] = []
+        for key, expected_type in (
+            ("records", dict),
+            ("pending_notifications", list),
+            ("source_validators", dict),
+            ("source_health", dict),
+            ("recent_changes", list),
+        ):
+            if not isinstance(loaded.get(key), expected_type):
+                loaded[key] = expected_type()
         return loaded
     except (OSError, ValueError, json.JSONDecodeError):
         logger.exception("Could not load state file %s; starting with empty state", state_path)
@@ -75,11 +79,10 @@ def apply_observations(
         event_id = str(event.get("event_id") or "").strip()
         if not event_id:
             continue
-
         digest = event_digest(event)
         old_record = state["records"].get(event_id)
         if old_record and old_record.get("digest") == digest:
-            old_record["last_seen"] = utc_now()
+            # Unchanged records must not mutate the persisted state on every run.
             continue
 
         change_type = "updated" if old_record else "new"
@@ -89,17 +92,13 @@ def apply_observations(
             new_count += 1
 
         now = utc_now()
-        record = {
+        state["records"][event_id] = {
             "digest": digest,
             "first_seen": old_record.get("first_seen", now) if old_record else now,
-            "last_seen": now,
+            "last_changed": now,
             "event": event,
             "last_notified_digest": old_record.get("last_notified_digest") if old_record else None,
         }
-        state["records"][event_id] = record
-
-        if old_record and old_record.get("digest") == digest:
-            continue
 
         notification_id = f"{event_id}:{digest[:16]}"
         if emit_notifications and notification_id not in pending_ids:
@@ -127,7 +126,7 @@ def apply_observations(
     if len(state["records"]) > max_records:
         ordered = sorted(
             state["records"].items(),
-            key=lambda pair: pair[1].get("last_seen", ""),
+            key=lambda pair: pair[1].get("last_changed", ""),
         )
         for event_id, _ in ordered[: len(state["records"]) - max_records]:
             state["records"].pop(event_id, None)

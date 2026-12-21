@@ -1,6 +1,9 @@
 name: RADA Intelligence
 
 on:
+  push:
+    branches:
+      - feature/rada-intelligence-foundation
   workflow_dispatch:
   schedule:
     - cron: "*/15 * * * *" # Check the primary sources every 15 minutes.
@@ -36,7 +39,10 @@ jobs:
           python -m compileall -q rada_intelligence vru_api.py
           python -m unittest discover -s tests -v
 
+      # A push to the feature branch runs tests only. The collector starts
+      # after a manual dispatch or after this branch is merged into main.
       - name: Collect official parliamentary sources
+        if: github.event_name != 'push'
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
@@ -46,6 +52,7 @@ jobs:
         run: python -m rada_intelligence
 
       - name: Persist non-sensitive monitoring state
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

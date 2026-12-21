@@ -40,7 +40,11 @@ def _result_summary(result_items: Any) -> list[dict[str, str]]:
         }
         names = item.get("result_by_name")
         if isinstance(names, list):
+            names_json = json.dumps(names, ensure_ascii=False, sort_keys=True)
             summary["result_by_name_count"] = str(len(names))
+            summary["result_by_name_hash"] = hashlib.sha256(
+                names_json.encode("utf-8")
+            ).hexdigest()[:16]
         if summary:
             summaries.append(summary)
     return summaries
@@ -70,14 +74,18 @@ def extract_plenary_events(
         if not isinstance(events, list):
             continue
 
-        for event_index, event in enumerate(events):
+        duplicate_counts: dict[tuple[str, str, str], int] = {}
+        for event in events:
             if not isinstance(event, dict):
                 continue
             event_date = _clean(event.get("date_event")) or question_date
             event_name = _clean(event.get("name_event"))
             event_type = _clean(event.get("type_event"))
-            results = _result_summary(event.get("result_event"))
+            signature = (event_date, event_type, event_name)
+            occurrence = duplicate_counts.get(signature, 0)
+            duplicate_counts[signature] = occurrence + 1
 
+            results = _result_summary(event.get("result_event"))
             has_vote = any(
                 any(key in result for key in ("voting_result", "for", "against", "abstain"))
                 for result in results
@@ -93,7 +101,7 @@ def extract_plenary_events(
                 event_date,
                 event_type,
                 event_name,
-                str(event_index),
+                str(occurrence),
             )
             event_id = "zal:" + hashlib.sha256(
                 "|".join(stable_parts).encode("utf-8")
@@ -142,18 +150,21 @@ def build_bill_registration_event(
 
     source_url = _clean(details.get("card_url") or item.get("card_url"))
     registration_date = _clean(details.get("date"))
+    detail_title = _clean(details.get("title")).casefold()
+    is_bill = detail_title.startswith(("проєкт закону", "проект закону"))
+    kind = "bill_registration" if is_bill else "document_registration"
     event_id = f"zpr:bill-registration:{number}"
 
     return {
         "event_id": event_id,
-        "kind": "bill_registration",
-        "title": title or f"Зареєстровано законопроєкт №{number}",
+        "kind": kind,
+        "title": title or f"Новий документ у реєстрі ВРУ №{number}",
         "occurred_at": registration_date,
         "description": _clean(item.get("list_title")),
         "number": number,
         "authors": authors,
         "sponsor": _clean(details.get("sponsor")),
-        "source_name": "Офіційна картка законопроєкту ВРУ",
+        "source_name": "Офіційний реєстр документів ВРУ",
         "source_url": source_url,
         "payload": {
             "number": number,

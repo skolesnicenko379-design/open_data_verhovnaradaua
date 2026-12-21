@@ -27,7 +27,6 @@ def render_notification(notification: dict[str, Any]) -> str:
     event = notification.get("event", {})
     change = notification.get("change_type", "new")
     heading = "НОВА ПОДІЯ У ВРУ" if change == "new" else "ОНОВЛЕННЯ ДАНИХ ВРУ"
-
     lines = [f"<b>{heading}</b>", f"<b>{_safe(event.get('title'), 900)}</b>"]
 
     occurred_at = event.get("occurred_at")
@@ -35,7 +34,7 @@ def render_notification(notification: dict[str, Any]) -> str:
         lines.append(f"<b>Дата в джерелі:</b> {_safe(occurred_at, 100)}")
 
     kind = event.get("kind")
-    if kind == "bill_registration":
+    if kind in ("bill_registration", "document_registration"):
         number = event.get("number")
         if number:
             lines.append(f"<b>Реєстраційний номер:</b> {_safe(number, 50)}")
@@ -44,7 +43,12 @@ def render_notification(notification: dict[str, Any]) -> str:
             lines.append("<b>Ініціатори:</b> " + _safe("; ".join(map(str, authors)), 900))
         if event.get("sponsor"):
             lines.append("<b>Суб'єкт ініціативи:</b> " + _safe(event["sponsor"], 300))
-        lines.append("<b>Дія:</b> зареєстровано нову законодавчу ініціативу.")
+        action = (
+            "зареєстровано законопроєкт."
+            if kind == "bill_registration"
+            else "виявлено новий документ у переліку надходжень ВРУ."
+        )
+        lines.append(f"<b>Дія:</b> {action}")
     elif kind == "plenary_event":
         if event.get("question_id"):
             lines.append(f"<b>ID питання:</b> {_safe(event['question_id'], 60)}")
@@ -59,26 +63,31 @@ def render_notification(notification: dict[str, Any]) -> str:
             fields = [
                 f"{key}: {value}"
                 for key, value in result.items()
-                if key != "result_by_name_count"
+                if key not in ("result_by_name_count", "result_by_name_hash")
             ]
             if result.get("result_by_name_count"):
                 fields.append(f"поіменних записів: {result['result_by_name_count']}")
             if fields:
                 lines.append("<b>Результат у джерелі:</b> " + _safe("; ".join(fields), 500))
-    else:
-        if event.get("description"):
-            lines.append(_safe(event["description"], 800))
+            if result.get("result_by_name_hash"):
+                lines.append(
+                    "<b>Контрольний відбиток поіменних результатів:</b> "
+                    + _safe(result["result_by_name_hash"], 30)
+                )
+    elif event.get("description"):
+        lines.append(_safe(event["description"], 800))
 
     if change == "updated":
-        lines.append("Змінилися дані раніше зафіксованого запису. Перевір попередню та актуальну версії у джерелі.")
+        lines.append(
+            "Змінилися дані раніше зафіксованого запису. "
+            "Перевір актуальну версію у першоджерелі."
+        )
 
     source_url = event.get("source_url")
     if source_url:
         lines.append(f'Джерело: <a href="{_safe(source_url, 1500)}">офіційний ресурс ВРУ</a>')
 
-    # Telegram message limit is 4096 characters. Keep a safety margin.
-    message = "\n\n".join(part for part in lines if part)
-    return message[:3900]
+    return "\n\n".join(part for part in lines if part)[:3900]
 
 
 async def deliver_pending(state: dict[str, Any], max_per_run: int = 20) -> int:

@@ -17,8 +17,8 @@ from .telegram import deliver_pending
 logger = logging.getLogger(__name__)
 
 STATE_PATH = Path(os.getenv("RADA_STATE_PATH", "rada_intelligence_state.json"))
-LOOKBACK_DAYS = int(os.getenv("RADA_LOOKBACK_DAYS", "4"))
-MAX_NEW_BILLS_PER_RUN = int(os.getenv("RADA_MAX_NEW_BILLS_PER_RUN", "30"))
+LOOKBACK_DAYS = max(0, min(int(os.getenv("RADA_LOOKBACK_DAYS", "4")), 14))
+MAX_NEW_BILLS_PER_RUN = max(1, int(os.getenv("RADA_MAX_NEW_BILLS_PER_RUN", "30")))
 
 
 def _source_health(
@@ -28,11 +28,9 @@ def _source_health(
     status: str,
     details: str = "",
 ) -> None:
-    state.setdefault("source_health", {})[name] = {
-        "status": status,
-        "details": details[:500],
-        "checked_at": datetime.now(ZoneInfo("Europe/Kyiv")).isoformat(timespec="seconds"),
-    }
+    new_health = {"status": status, "details": details[:500]}
+    if state.setdefault("source_health", {}).get(name) != new_health:
+        state["source_health"][name] = new_health
 
 
 def _update_validators(
@@ -40,14 +38,13 @@ def _update_validators(
     url: str,
     last_modified: str | None,
     etag: str | None,
-) -> dict[str, str]:
+) -> None:
     existing = state.setdefault("source_validators", {}).get(url, {})
     if last_modified:
         existing["last_modified"] = last_modified
     if etag:
         existing["etag"] = etag
     state["source_validators"][url] = existing
-    return existing
 
 
 def _discover_chronology(client: OpenDataClient) -> dict[str, Any]:
@@ -82,12 +79,7 @@ def _collect_plenary(
             url = client.chronology_file_url(metadata, day)
             validators = state.setdefault("source_validators", {}).get(url, {})
             result = client.fetch_json(url, validators)
-            _update_validators(
-                state,
-                url,
-                result.last_modified,
-                result.etag,
-            )
+            _update_validators(state, url, result.last_modified, result.etag)
 
             if result.status_code == 404:
                 logger.debug("No chronology file published for %s", day.isoformat())
@@ -100,13 +92,12 @@ def _collect_plenary(
                 continue
 
             successful = True
-            observations.extend(
-                extract_plenary_events(result.data, result.url)
-            )
+            day_events = extract_plenary_events(result.data, result.url)
+            observations.extend(day_events)
             logger.info(
                 "Chronology %s: extracted %d events",
                 day.isoformat(),
-                len(observations),
+                len(day_events),
             )
         except Exception as exc:
             logger.exception("Failed to collect chronology for %s: %s", day, exc)
@@ -115,7 +106,7 @@ def _collect_plenary(
         state,
         "plenary_chronology",
         status="ok" if successful else "unavailable",
-        details=f"observations={len(observations)}; lookback_days={LOOKBACK_DAYS}",
+        details=f"lookback_days={LOOKBACK_DAYS}",
     )
     return observations, successful
 
@@ -123,11 +114,10 @@ def _collect_plenary(
 def _collect_bill_registrations(
     state: dict[str, Any],
 ) -> tuple[list[dict[str, Any]], bool]:
-    """Use the existing official bill-card parser for new registrations.
+    """Collect new records from the official bill register.
 
-    The ZPR open-data catalogue is discovered separately; the HTML card parser is
-    retained for this first iteration because the ZPR bulk JSON schema still needs
-    a verified field mapping before it can safely replace the existing parser.
+    The HTML card parser is retained for this first iteration because the ZPR bulk
+    JSON schema needs a verified field mapping before it can safely replace it.
     """
     observations: list[dict[str, Any]] = []
     try:
@@ -140,49 +130,44 @@ def _collect_bill_registrations(
         return observations, False
 
     records = state.setdefault("records", {})
-    pending_ids = set(records)
+    known_ids = set(records)
     first_run = not state.get("initialized", False)
-    processed = 0
+    detailed_count = 0
 
-    # On bootstrap, record every item from the current period without flooding
-    # Telegram with the entire recent register. Later runs enrich only unseen bills.
+    # Bootstrap the full currently listed period without sending historical alerts.
+    # On subsequent runs, detail-fetch new cards up to a bounded per-run limit.
     for item in items:
         number = str(item.get("number", "")).strip()
         if not number:
             continue
 
         event_id = f"zpr:bill-registration:{number}"
-        if event_id in pending_ids:
+        if event_id in known_ids:
             continue
 
         bill = None
-        if not first_run and processed < MAX_NEW_BILLS_PER_RUN:
+        if not first_run and detailed_count < MAX_NEW_BILLS_PER_RUN:
             try:
                 bill = get_bill_details(item)
             except Exception:
-                logger.exception("Could not read bill card %s", number)
+                logger.exception("Could not read document card %s", number)
+            detailed_count += 1
 
         event = build_bill_registration_event(item, bill)
         if event:
             observations.append(event)
-            processed += 1
 
     _source_health(
         state,
         "bill_registrations",
         status="ok",
-        details=f"listed={len(items)}; newly_observed={len(observations)}",
+        details=f"listed={len(items)}",
     )
     return observations, True
 
 
-def _check_catalogs(client: OpenDataClient, state: dict[str, Any]) -> bool:
-    """Record health of the three main official source registries.
-
-    This also verifies that the portal's top-level catalogues remain reachable.
-    Detailed adapters for every ZPR/MPS child dataset are a subsequent stage.
-    """
-    all_ok = True
+def _check_catalogs(client: OpenDataClient, state: dict[str, Any]) -> None:
+    """Check reachability and publication metadata of the ZPR, ZAL and MPS registries."""
     for registry_id in ("zpr", "zal", "mps"):
         try:
             result = client.fetch_json(f"/ogd/{registry_id}/list.json")
@@ -198,7 +183,6 @@ def _check_catalogs(client: OpenDataClient, state: dict[str, Any]) -> bool:
                 ),
             )
         except Exception as exc:
-            all_ok = False
             logger.exception("Official %s catalogue unavailable: %s", registry_id, exc)
             _source_health(
                 state,
@@ -206,7 +190,6 @@ def _check_catalogs(client: OpenDataClient, state: dict[str, Any]) -> bool:
                 status="error",
                 details=str(exc),
             )
-    return all_ok
 
 
 async def run() -> None:
@@ -247,13 +230,6 @@ async def run() -> None:
             "Initial baseline created: %d records; notifications intentionally suppressed.",
             len(state.get("records", {})),
         )
-
-    state["last_run_at"] = datetime.now(ZoneInfo("Europe/Kyiv")).isoformat(
-        timespec="seconds"
-    )
-    state["last_run_observations"] = len(all_observations)
-    state["last_run_new"] = new_count
-    state["last_run_changed"] = changed_count
 
     delivered = await deliver_pending(state)
     logger.info(

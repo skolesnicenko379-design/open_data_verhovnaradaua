@@ -30,15 +30,15 @@
   "source_health": {
     "catalog_zpr": {
       "status": "ok",
-      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-22T17:59:46"
+      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-22T23:05:42"
     },
     "catalog_zal": {
       "status": "ok",
-      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-22T17:59:24"
+      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-22T23:04:45"
     },
     "catalog_mps": {
       "status": "ok",
-      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-22T18:02:25"
+      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-22T23:07:42"
     },
     "plenary_chronology": {
       "status": "ok",
@@ -5825,7 +5825,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "6712ca544f83b9082ec3ab6473a02a653b81fa6c80dbd005f4b2b51b39df643b"
     },
     "zal:fbd1a97c03bc1815f06d8997": {
       "digest": "a8ceb38afefcc171d4521f6ef9cd38944b6f480c7849d4d05157978ba3442288",
@@ -5878,7 +5878,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "a8ceb38afefcc171d4521f6ef9cd38944b6f480c7849d4d05157978ba3442288"
     },
     "zal:a8fbe784879b9b66ef0957fb": {
       "digest": "a736683559f48fcef1735c161f75f29d4d3085fbaed2f2a61cfaeee9c53fe6d6",
@@ -5931,7 +5931,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "a736683559f48fcef1735c161f75f29d4d3085fbaed2f2a61cfaeee9c53fe6d6"
     },
     "zal:483970ddf5e33f96eff05d41": {
       "digest": "6549a35ad47e4788bfb166056a223197afd5034a2db598d4e5236d774c2e0968",
@@ -5968,7 +5968,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "6549a35ad47e4788bfb166056a223197afd5034a2db598d4e5236d774c2e0968"
     },
     "zal:32f2a9be63d885ef12963bcf": {
       "digest": "421a5480c0d68f26c94cf7046eb85f26c3368736133566d3111031f18c4c0dc2",
@@ -6021,7 +6021,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "421a5480c0d68f26c94cf7046eb85f26c3368736133566d3111031f18c4c0dc2"
     },
     "zal:5124781758ef3e1a366d5fbc": {
       "digest": "eef56a7a62ad97cfd7ac807b24032a9c5fa0e9c20b1419a1468b5c682ed722ad",
@@ -6074,7 +6074,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "eef56a7a62ad97cfd7ac807b24032a9c5fa0e9c20b1419a1468b5c682ed722ad"
     },
     "zal:acf24aceec97e2f1b3e07cb2": {
       "digest": "c4eaa169e5a9358a86a3c04f3d696f92e15fc793d3280bfe55a6d17fb5d5cd05",
@@ -6127,7 +6127,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "c4eaa169e5a9358a86a3c04f3d696f92e15fc793d3280bfe55a6d17fb5d5cd05"
     },
     "zal:2b1085097bf0d4a547a12095": {
       "digest": "94e67c72455f7a8479e43bdeb9ea2b600652e6c626e466c474ff99487148717a",
@@ -6180,7 +6180,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "94e67c72455f7a8479e43bdeb9ea2b600652e6c626e466c474ff99487148717a"
     },
     "zal:252162d1380e7f4988948591": {
       "digest": "77caf7ab6599d6a319c575749034d07123362009c250de063b024bdf0d0e406f",
@@ -6233,7 +6233,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "77caf7ab6599d6a319c575749034d07123362009c250de063b024bdf0d0e406f"
     },
     "zal:a2f2e2a3a90c188af8944a15": {
       "digest": "22b83c8e9d812d6d9c9975482201730ab169f7cd8b557609519f9d3810282ce4",
@@ -6286,7 +6286,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "22b83c8e9d812d6d9c9975482201730ab169f7cd8b557609519f9d3810282ce4"
     },
     "zal:e40dacfa7b3e6f59cba421fe": {
       "digest": "61be9c67837ea572e78b5710c9bb52ed2b4df9d0a6215b0df0c8e1ee4aace5b3",
@@ -6323,7 +6323,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "61be9c67837ea572e78b5710c9bb52ed2b4df9d0a6215b0df0c8e1ee4aace5b3"
     },
     "zal:b43ba190965213742c7682f1": {
       "digest": "ddd3625f95a457abd697fc6543c3b3be0a18b1b417a996516c32aeef86b9c5ce",
@@ -6376,7 +6376,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "ddd3625f95a457abd697fc6543c3b3be0a18b1b417a996516c32aeef86b9c5ce"
     },
     "zal:dadb1111869dac12cf9bfce2": {
       "digest": "d4cffe96fdb86fb6d3195ed25fd52cb675cc06711691e59ab5c3b44cfaf04f72",
@@ -6429,7 +6429,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "d4cffe96fdb86fb6d3195ed25fd52cb675cc06711691e59ab5c3b44cfaf04f72"
     },
     "zal:b52aa9fd7eb5173f4db461b7": {
       "digest": "05fee09cf65c4f9780379b345fe1ce157a71ae0d7d6afe6c3851e22b561664a7",
@@ -6482,7 +6482,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "05fee09cf65c4f9780379b345fe1ce157a71ae0d7d6afe6c3851e22b561664a7"
     },
     "zal:9e9c0efc745d8145985914ca": {
       "digest": "ded455580fd074aa3787a87e83e7f37d651f5ab6e43f69ccd0b16fdeda288501",
@@ -6535,7 +6535,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "ded455580fd074aa3787a87e83e7f37d651f5ab6e43f69ccd0b16fdeda288501"
     },
     "zal:9dbc2f79bfd6ccd06c5d65e4": {
       "digest": "9cae491969e6f5d5575265263524da962e85383921bc44ff2a94b4593d52cf1c",
@@ -6572,7 +6572,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "9cae491969e6f5d5575265263524da962e85383921bc44ff2a94b4593d52cf1c"
     },
     "zal:a84bed460321f10f196f9cc2": {
       "digest": "c0dd3bb335012c303c7b1c5b5c0aea41d7ae322d630b98b56cc15137b69d3a18",
@@ -6609,7 +6609,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "c0dd3bb335012c303c7b1c5b5c0aea41d7ae322d630b98b56cc15137b69d3a18"
     },
     "zal:4b0f0a847a610ec612a312d3": {
       "digest": "45f18ce4262c708fb3b0aa3aa4aa08272dccded6794b81f740e5ced04951d9f1",
@@ -6646,7 +6646,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "45f18ce4262c708fb3b0aa3aa4aa08272dccded6794b81f740e5ced04951d9f1"
     },
     "zal:1a6d5946a654e9dfec7aa441": {
       "digest": "566ca5a0bfc2770b7c8b10252d2159cd5b024f839e5db2d73cf306fbb22f7569",
@@ -6683,7 +6683,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "566ca5a0bfc2770b7c8b10252d2159cd5b024f839e5db2d73cf306fbb22f7569"
     },
     "zal:7860d0baaab560a2fc75a9dc": {
       "digest": "c78a98009db0d364da669ebb66404840101771a2f05226a62f50e0b788ee2606",
@@ -6720,7 +6720,7 @@
           ]
         }
       },
-      "last_notified_digest": null
+      "last_notified_digest": "c78a98009db0d364da669ebb66404840101771a2f05226a62f50e0b788ee2606"
     },
     "zal:17a7c6eac586772e5c3fe749": {
       "digest": "23850798428f7b1ca610f0595d79d67f9bc0e301138132f300718c7c900830d1",
@@ -9109,954 +9109,6 @@
     }
   },
   "pending_notifications": [
-    {
-      "notification_id": "zal:01f47feb60b2c624df7e1004:6712ca544f83b908",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:01f47feb60b2c624df7e1004",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:16:16",
-        "description": "Поіменне голосування про проєкт Закону про забезпечення відокремлення діяльності з виробництва електричної енергії оператора газотранспортної системи (№16146) - у другому читанні та в цілому",
-        "question_id": "202612223",
-        "question_date": "22.12.2026 13:13:00",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "246",
-            "against": "0",
-            "abstain": "16",
-            "not_voting": "49",
-            "absent": "81",
-            "presence": "311",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "64ef29b16724d5c8"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612223",
-          "question_date": "22.12.2026 13:13:00",
-          "event_date": "22.12.2026 13:16:16",
-          "name_event": "Поіменне голосування про проєкт Закону про забезпечення відокремлення діяльності з виробництва електричної енергії оператора газотранспортної системи (№16146) - у другому читанні та в цілому",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "246",
-              "against": "0",
-              "abstain": "16",
-              "not_voting": "49",
-              "absent": "81",
-              "presence": "311",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "64ef29b16724d5c8"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:fbd1a97c03bc1815f06d8997:a8ceb38afefcc171",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:fbd1a97c03bc1815f06d8997",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:17:04",
-        "description": "Поіменне голосування про включення до порядку денного сесії проєкту Закону про внесення змін до деяких законодавчих актів України щодо приведення їх у відповідність до норм права ЄС у сфері транскордонної охорони здоров’я та координації систем соціального забезпечення у частині, що стосується медичних послуг (№15542)",
-        "question_id": "202612224",
-        "question_date": "22.12.2026 13:16:35",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "265",
-            "against": "0",
-            "abstain": "1",
-            "not_voting": "52",
-            "absent": "74",
-            "presence": "318",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "5a0f15d5cfcd4033"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612224",
-          "question_date": "22.12.2026 13:16:35",
-          "event_date": "22.12.2026 13:17:04",
-          "name_event": "Поіменне голосування про включення до порядку денного сесії проєкту Закону про внесення змін до деяких законодавчих актів України щодо приведення їх у відповідність до норм права ЄС у сфері транскордонної охорони здоров’я та координації систем соціального забезпечення у частині, що стосується медичних послуг (№15542)",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "265",
-              "against": "0",
-              "abstain": "1",
-              "not_voting": "52",
-              "absent": "74",
-              "presence": "318",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "5a0f15d5cfcd4033"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:a8fbe784879b9b66ef0957fb:a736683559f48fce",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:a8fbe784879b9b66ef0957fb",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:17:26",
-        "description": "Поіменне голосування про проєкт Закону про внесення змін до деяких законодавчих актів України щодо приведення їх у відповідність до норм права ЄС у сфері транскордонної охорони здоров’я та координації систем соціального забезпечення у частині, що стосується медичних послуг (№15542) - за основу",
-        "question_id": "202612224",
-        "question_date": "22.12.2026 13:16:35",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "268",
-            "against": "0",
-            "abstain": "3",
-            "not_voting": "49",
-            "absent": "72",
-            "presence": "320",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "661b065f00b3b924"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612224",
-          "question_date": "22.12.2026 13:16:35",
-          "event_date": "22.12.2026 13:17:26",
-          "name_event": "Поіменне голосування про проєкт Закону про внесення змін до деяких законодавчих актів України щодо приведення їх у відповідність до норм права ЄС у сфері транскордонної охорони здоров’я та координації систем соціального забезпечення у частині, що стосується медичних послуг (№15542) - за основу",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "268",
-              "against": "0",
-              "abstain": "3",
-              "not_voting": "49",
-              "absent": "72",
-              "presence": "320",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "661b065f00b3b924"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:483970ddf5e33f96eff05d41:6549a35ad47e4788",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:483970ddf5e33f96eff05d41",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:17:36",
-        "description": "Радуцький М.Б.",
-        "question_id": "202612224",
-        "question_date": "22.12.2026 13:16:35",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612224",
-          "question_date": "22.12.2026 13:16:35",
-          "event_date": "22.12.2026 13:17:36",
-          "name_event": "Радуцький М.Б.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:32f2a9be63d885ef12963bcf:421a5480c0d68f26",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:32f2a9be63d885ef12963bcf",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:18:39",
-        "description": "Поіменне голосування про проєкт Закону  про внесення змін до Закону України \"Про основи соціальної захищеності осіб з інвалідністю в Україні\" щодо удосконалення механізму забезпечення розумного пристосування (№14389) - за основу",
-        "question_id": "202612225",
-        "question_date": "22.12.2026 13:18:10",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "280",
-            "against": "0",
-            "abstain": "0",
-            "not_voting": "46",
-            "absent": "66",
-            "presence": "326",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "e463e97ee8a68ee2"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612225",
-          "question_date": "22.12.2026 13:18:10",
-          "event_date": "22.12.2026 13:18:39",
-          "name_event": "Поіменне голосування про проєкт Закону  про внесення змін до Закону України \"Про основи соціальної захищеності осіб з інвалідністю в Україні\" щодо удосконалення механізму забезпечення розумного пристосування (№14389) - за основу",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "280",
-              "against": "0",
-              "abstain": "0",
-              "not_voting": "46",
-              "absent": "66",
-              "presence": "326",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "e463e97ee8a68ee2"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:5124781758ef3e1a366d5fbc:eef56a7a62ad97cf",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:5124781758ef3e1a366d5fbc",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:19:15",
-        "description": "Поіменне голосування про проєкт Постанови про внесення змін до Постанови Верховної Ради України \"Про обрання голів, перших заступників, заступників голів, секретарів, членів комітетів Верховної Ради України дев’ятого скликання\" (№16286) - в цілому",
-        "question_id": "202612226",
-        "question_date": "22.12.2026 13:18:44",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "288",
-            "against": "0",
-            "abstain": "1",
-            "not_voting": "36",
-            "absent": "67",
-            "presence": "325",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "b5dc46121b593f68"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612226",
-          "question_date": "22.12.2026 13:18:44",
-          "event_date": "22.12.2026 13:19:15",
-          "name_event": "Поіменне голосування про проєкт Постанови про внесення змін до Постанови Верховної Ради України \"Про обрання голів, перших заступників, заступників голів, секретарів, членів комітетів Верховної Ради України дев’ятого скликання\" (№16286) - в цілому",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "288",
-              "against": "0",
-              "abstain": "1",
-              "not_voting": "36",
-              "absent": "67",
-              "presence": "325",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "b5dc46121b593f68"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:acf24aceec97e2f1b3e07cb2:c4eaa169e5a9358a",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:acf24aceec97e2f1b3e07cb2",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:19:54",
-        "description": "Поіменне голосування про проєкт Постанови про утворення Тимчасової слідчої комісії Верховної Ради України з питань розслідування злочинів Російської Федерації у сфері культури та медіа як складових геноцидної політики проти українського народу (№16297) - в цілому з урахуванням зауважень та пропозицій щодо нової редакції проєкту Постанови, викладених у висновку головного комітету",
-        "question_id": "202612227",
-        "question_date": "22.12.2026 13:19:21",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "285",
-            "against": "0",
-            "abstain": "1",
-            "not_voting": "40",
-            "absent": "66",
-            "presence": "326",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "c606f9900ced3260"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612227",
-          "question_date": "22.12.2026 13:19:21",
-          "event_date": "22.12.2026 13:19:54",
-          "name_event": "Поіменне голосування про проєкт Постанови про утворення Тимчасової слідчої комісії Верховної Ради України з питань розслідування злочинів Російської Федерації у сфері культури та медіа як складових геноцидної політики проти українського народу (№16297) - в цілому з урахуванням зауважень та пропозицій щодо нової редакції проєкту Постанови, викладених у висновку головного комітету",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "285",
-              "against": "0",
-              "abstain": "1",
-              "not_voting": "40",
-              "absent": "66",
-              "presence": "326",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "c606f9900ced3260"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:2b1085097bf0d4a547a12095:94e67c72455f7a84",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:2b1085097bf0d4a547a12095",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:20:27",
-        "description": "Поіменне голосування про проєкт Закону про ратифікацію Рамкової угоди між Україною та Організацією співробітництва в галузі озброєння (ОСГО) про участь України у програмах, управління якими здійснює ОСГО (№0408) - за основу та в цілому",
-        "question_id": "202612228",
-        "question_date": "22.12.2026 13:20:00",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "294",
-            "against": "0",
-            "abstain": "0",
-            "not_voting": "33",
-            "absent": "65",
-            "presence": "327",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "b2de096c0a7c1f6c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612228",
-          "question_date": "22.12.2026 13:20:00",
-          "event_date": "22.12.2026 13:20:27",
-          "name_event": "Поіменне голосування про проєкт Закону про ратифікацію Рамкової угоди між Україною та Організацією співробітництва в галузі озброєння (ОСГО) про участь України у програмах, управління якими здійснює ОСГО (№0408) - за основу та в цілому",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "294",
-              "against": "0",
-              "abstain": "0",
-              "not_voting": "33",
-              "absent": "65",
-              "presence": "327",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "b2de096c0a7c1f6c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:252162d1380e7f4988948591:77caf7ab6599d6a3",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:252162d1380e7f4988948591",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:21:06",
-        "description": "Поіменне голосування про проєкт Закону про ратифікацію Угоди про надання інвестиційного гранту (\"Відновлення водопостачання і водовідведення України\") (Грант А) між Україною та Європейським інвестиційним банком (№0400) - за основу та в цілому",
-        "question_id": "202612229",
-        "question_date": "22.12.2026 13:20:33",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "298",
-            "against": "0",
-            "abstain": "1",
-            "not_voting": "29",
-            "absent": "64",
-            "presence": "328",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "ae4a7fe50dedca39"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "202612229",
-          "question_date": "22.12.2026 13:20:33",
-          "event_date": "22.12.2026 13:21:06",
-          "name_event": "Поіменне голосування про проєкт Закону про ратифікацію Угоди про надання інвестиційного гранту (\"Відновлення водопостачання і водовідведення України\") (Грант А) між Україною та Європейським інвестиційним банком (№0400) - за основу та в цілому",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "298",
-              "against": "0",
-              "abstain": "1",
-              "not_voting": "29",
-              "absent": "64",
-              "presence": "328",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "ae4a7fe50dedca39"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:a2f2e2a3a90c188af8944a15:22b83c8e9d812d6d",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:a2f2e2a3a90c188af8944a15",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:21:39",
-        "description": "Поіменне голосування про проєкт Постанови про звільнення Пліса Г.В. з посади члена Рахункової палати (№16326) - в цілому",
-        "question_id": "2026122210",
-        "question_date": "22.12.2026 13:21:11",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "289",
-            "against": "0",
-            "abstain": "1",
-            "not_voting": "37",
-            "absent": "65",
-            "presence": "327",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "495c38c8df40d442"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122210",
-          "question_date": "22.12.2026 13:21:11",
-          "event_date": "22.12.2026 13:21:39",
-          "name_event": "Поіменне голосування про проєкт Постанови про звільнення Пліса Г.В. з посади члена Рахункової палати (№16326) - в цілому",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "289",
-              "against": "0",
-              "abstain": "1",
-              "not_voting": "37",
-              "absent": "65",
-              "presence": "327",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "495c38c8df40d442"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:e40dacfa7b3e6f59cba421fe:61be9c67837ea572",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:e40dacfa7b3e6f59cba421fe",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:21:48",
-        "description": "Мотовиловець А.В.",
-        "question_id": "2026122210",
-        "question_date": "22.12.2026 13:21:11",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122210",
-          "question_date": "22.12.2026 13:21:11",
-          "event_date": "22.12.2026 13:21:48",
-          "name_event": "Мотовиловець А.В.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:b43ba190965213742c7682f1:ddd3625f95a457ab",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:b43ba190965213742c7682f1",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:22:46",
-        "description": "Поіменне голосування про пропозицію народного депутата України Мотовиловця А.В. щодо зміни черговості розгляду питань порядку денного",
-        "question_id": "2026122219",
-        "question_date": "22.12.2026 13:22:19",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "292",
-            "against": "0",
-            "abstain": "0",
-            "not_voting": "37",
-            "absent": "63",
-            "presence": "329",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "7bdf76a2b8455ea1"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122219",
-          "question_date": "22.12.2026 13:22:19",
-          "event_date": "22.12.2026 13:22:46",
-          "name_event": "Поіменне голосування про пропозицію народного депутата України Мотовиловця А.В. щодо зміни черговості розгляду питань порядку денного",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "292",
-              "against": "0",
-              "abstain": "0",
-              "not_voting": "37",
-              "absent": "63",
-              "presence": "329",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "7bdf76a2b8455ea1"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:dadb1111869dac12cf9bfce2:d4cffe96fdb86fb6",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:dadb1111869dac12cf9bfce2",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:23:30",
-        "description": "Поіменне голосування про включення до порядку денного сесії проєкту Закону про внесення змін до статті 13 Закону України \"Про вивезення, ввезення та повернення культурних цінностей\" щодо особливостей збереження культурних цінностей на період дії правового режиму воєнного стану (№16289)",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "293",
-            "against": "0",
-            "abstain": "0",
-            "not_voting": "36",
-            "absent": "63",
-            "presence": "329",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "c4be2b977dd0835c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:23:30",
-          "name_event": "Поіменне голосування про включення до порядку денного сесії проєкту Закону про внесення змін до статті 13 Закону України \"Про вивезення, ввезення та повернення культурних цінностей\" щодо особливостей збереження культурних цінностей на період дії правового режиму воєнного стану (№16289)",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "293",
-              "against": "0",
-              "abstain": "0",
-              "not_voting": "36",
-              "absent": "63",
-              "presence": "329",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "c4be2b977dd0835c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:b52aa9fd7eb5173f4db461b7:05fee09cf65c4f97",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:b52aa9fd7eb5173f4db461b7",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:23:54",
-        "description": "Поіменне голосування про визначення проєкту  Закону про внесення змін до статті 13 Закону України \"Про вивезення, ввезення та повернення культурних цінностей\" щодо особливостей збереження культурних цінностей на період дії правового режиму воєнного стану (№16289) невідкладним та скорочення строків внесення альтернативних законопроєктів до початку розгляду питання",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "287",
-            "against": "0",
-            "abstain": "2",
-            "not_voting": "40",
-            "absent": "63",
-            "presence": "329",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "5d699cfee6571c0f"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:23:54",
-          "name_event": "Поіменне голосування про визначення проєкту  Закону про внесення змін до статті 13 Закону України \"Про вивезення, ввезення та повернення культурних цінностей\" щодо особливостей збереження культурних цінностей на період дії правового режиму воєнного стану (№16289) невідкладним та скорочення строків внесення альтернативних законопроєктів до початку розгляду питання",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "287",
-              "against": "0",
-              "abstain": "2",
-              "not_voting": "40",
-              "absent": "63",
-              "presence": "329",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "5d699cfee6571c0f"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:9e9c0efc745d8145985914ca:ded455580fd074aa",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:9e9c0efc745d8145985914ca",
-        "kind": "plenary_event",
-        "title": "Результат голосування / розгляду",
-        "occurred_at": "22.12.2026 13:24:14",
-        "description": "Поіменне голосування про розгляд за скороченою процедурою проєкту Закону про внесення змін до статті 13 Закону України \"Про вивезення, ввезення та повернення культурних цінностей\" щодо особливостей збереження культурних цінностей на період дії правового режиму воєнного стану (№16289)",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "0",
-        "results": [
-          {
-            "voting_result": "1",
-            "for": "217",
-            "against": "4",
-            "abstain": "40",
-            "not_voting": "69",
-            "absent": "62",
-            "presence": "330",
-            "total": "392",
-            "result_by_name_count": "392",
-            "result_by_name_hash": "70f252e8c8e5d743"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:24:14",
-          "name_event": "Поіменне голосування про розгляд за скороченою процедурою проєкту Закону про внесення змін до статті 13 Закону України \"Про вивезення, ввезення та повернення культурних цінностей\" щодо особливостей збереження культурних цінностей на період дії правового режиму воєнного стану (№16289)",
-          "type_event": "0",
-          "result_summary": [
-            {
-              "voting_result": "1",
-              "for": "217",
-              "against": "4",
-              "abstain": "40",
-              "not_voting": "69",
-              "absent": "62",
-              "presence": "330",
-              "total": "392",
-              "result_by_name_count": "392",
-              "result_by_name_hash": "70f252e8c8e5d743"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:9dbc2f79bfd6ccd06c5d65e4:9cae491969e6f5d5",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:9dbc2f79bfd6ccd06c5d65e4",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:24:48",
-        "description": "Ар’єв В.І.",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:24:48",
-          "name_event": "Ар’єв В.І.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:a84bed460321f10f196f9cc2:c0dd3bb335012c30",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:a84bed460321f10f196f9cc2",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:25:04",
-        "description": "Княжицький М.Л.",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:25:04",
-          "name_event": "Княжицький М.Л.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:4b0f0a847a610ec612a312d3:45f18ce4262c708f",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:4b0f0a847a610ec612a312d3",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:27:05",
-        "description": "Стефанчук Р.О.",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:27:05",
-          "name_event": "Стефанчук Р.О.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:1a6d5946a654e9dfec7aa441:566ca5a0bfc2770b",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:1a6d5946a654e9dfec7aa441",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:27:09",
-        "description": "Санченко О.В.",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:27:09",
-          "name_event": "Санченко О.В.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
-    {
-      "notification_id": "zal:7860d0baaab560a2fc75a9dc:c78a98009db0d364",
-      "change_type": "new",
-      "queued_at": "2026-12-22T16:28:17+00:00",
-      "event": {
-        "event_id": "zal:7860d0baaab560a2fc75a9dc",
-        "kind": "plenary_event",
-        "title": "Подія пленарного засідання",
-        "occurred_at": "22.12.2026 13:27:20",
-        "description": "Кравчук Є.М.",
-        "question_id": "2026122212",
-        "question_date": "22.12.2026 13:22:54",
-        "raw_event_type": "8",
-        "results": [
-          {
-            "result_by_name_count": "0",
-            "result_by_name_hash": "4f53cda18c2baa0c"
-          }
-        ],
-        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
-        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/22122026.json",
-        "payload": {
-          "question_id": "2026122212",
-          "question_date": "22.12.2026 13:22:54",
-          "event_date": "22.12.2026 13:27:20",
-          "name_event": "Кравчук Є.М.",
-          "type_event": "8",
-          "result_summary": [
-            {
-              "result_by_name_count": "0",
-              "result_by_name_hash": "4f53cda18c2baa0c"
-            }
-          ]
-        }
-      },
-      "previous": null
-    },
     {
       "notification_id": "zal:17a7c6eac586772e5c3fe749:23850798428f7b1c",
       "change_type": "new",

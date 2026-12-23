@@ -27,22 +27,22 @@
       "etag": "\"7f36f-66339644827c0\""
     },
     "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json": {
-      "last_modified": "Mon, 30 Nov 2026 14:49:04 GMT",
-      "etag": "\"1574-6617f82d4f800\""
+      "last_modified": "Wed, 23 Dec 2026 13:00:05 GMT",
+      "etag": "\"10719-6634cab6d5f40\""
     }
   },
   "source_health": {
     "catalog_zpr": {
       "status": "ok",
-      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-23T10:01:48"
+      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-23T16:58:53"
     },
     "catalog_zal": {
       "status": "ok",
-      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-23T10:01:06"
+      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-23T16:58:28"
     },
     "catalog_mps": {
       "status": "ok",
-      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-23T10:03:52"
+      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-23T17:00:53"
     },
     "plenary_chronology": {
       "status": "ok",
@@ -9110,6 +9110,1157 @@
         }
       },
       "last_notified_digest": null
+    },
+    "zal:62b80a039964989d89a4d745": {
+      "digest": "a487f981bc5850d12a2eb5124bff315797b5b855139cd694f8ba86283d6005ba",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:62b80a039964989d89a4d745",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:20:26",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:20:26",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:5cb42cdd9c858a90aae699aa": {
+      "digest": "e71d71061e6c809dbc5644c73f5171d3a6eaef6ef01c8079ea604ebb59eabc28",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5cb42cdd9c858a90aae699aa",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:22:59",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:22:59",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:cfe56c4b04ec5247be8af475": {
+      "digest": "69d5ca6ec1bc3c4e6f6740d755af874b4234346285d34432cddffe9defc858c4",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:cfe56c4b04ec5247be8af475",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:25:03",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:25:03",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:5286956563442165f5368fa9": {
+      "digest": "c42e3921d138f35b5918185fcd0208f35276a893c1b9ea8fb8f18354d3db6368",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5286956563442165f5368fa9",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:25:13",
+        "description": "Железняк Я.І.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:25:13",
+          "name_event": "Железняк Я.І.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:cbab6bdfe7adf1c450fe06d9": {
+      "digest": "1eedd06370d4df95dcc03f144bdd9f5600372ec2d1b481e0f3d653c7f6bf60e5",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:cbab6bdfe7adf1c450fe06d9",
+        "kind": "plenary_event",
+        "title": "Результат голосування / розгляду",
+        "occurred_at": "23.12.2026 12:26:44",
+        "description": "Поіменне голосування про пропозицію народного депутата України Железняка Я.І. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 12:26:18",
+        "raw_event_type": "0",
+        "results": [
+          {
+            "voting_result": "0",
+            "for": "36",
+            "against": "0",
+            "abstain": "11",
+            "not_voting": "188",
+            "absent": "157",
+            "presence": "235",
+            "total": "392",
+            "result_by_name_count": "392",
+            "result_by_name_hash": "73122ade6f9761ae"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 12:26:18",
+          "event_date": "23.12.2026 12:26:44",
+          "name_event": "Поіменне голосування про пропозицію народного депутата України Железняка Я.І. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+          "type_event": "0",
+          "result_summary": [
+            {
+              "voting_result": "0",
+              "for": "36",
+              "against": "0",
+              "abstain": "11",
+              "not_voting": "188",
+              "absent": "157",
+              "presence": "235",
+              "total": "392",
+              "result_by_name_count": "392",
+              "result_by_name_hash": "73122ade6f9761ae"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:8d8a9ad100e1610dc7817c5c": {
+      "digest": "f0dc9cd00ff72788d6d5a7876c6115602f45d147ad7ea46c296e2236646dbaed",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:8d8a9ad100e1610dc7817c5c",
+        "kind": "plenary_event",
+        "title": "Результат голосування / розгляду",
+        "occurred_at": "23.12.2026 12:28:33",
+        "description": "Поіменне голосування про проєкт Постанови про скасування рішення Верховної Ради України від 9 грудня 2026 року про прийняття в цілому як закону проекту Закону про внесення змін до деяких законів України щодо посилення гарантій здійснення повноважень Національної комісії, що здійснює державне регулювання у сферах енергетики та комунальних послуг (реєстр. № 14282 від 08.12.2025) (№14282-П) - в цілому",
+        "question_id": "202612232",
+        "question_date": "23.12.2026 12:27:40",
+        "raw_event_type": "0",
+        "results": [
+          {
+            "voting_result": "0",
+            "for": "10",
+            "against": "8",
+            "abstain": "43",
+            "not_voting": "175",
+            "absent": "156",
+            "presence": "236",
+            "total": "392",
+            "result_by_name_count": "392",
+            "result_by_name_hash": "689ad0403730d86e"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612232",
+          "question_date": "23.12.2026 12:27:40",
+          "event_date": "23.12.2026 12:28:33",
+          "name_event": "Поіменне голосування про проєкт Постанови про скасування рішення Верховної Ради України від 9 грудня 2026 року про прийняття в цілому як закону проекту Закону про внесення змін до деяких законів України щодо посилення гарантій здійснення повноважень Національної комісії, що здійснює державне регулювання у сферах енергетики та комунальних послуг (реєстр. № 14282 від 08.12.2025) (№14282-П) - в цілому",
+          "type_event": "0",
+          "result_summary": [
+            {
+              "voting_result": "0",
+              "for": "10",
+              "against": "8",
+              "abstain": "43",
+              "not_voting": "175",
+              "absent": "156",
+              "presence": "236",
+              "total": "392",
+              "result_by_name_count": "392",
+              "result_by_name_hash": "689ad0403730d86e"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:152d1b39822ec89ca2c039af": {
+      "digest": "934fcbfe6709bae643e8c0dc6ade1ff22a98ce8a6caea7402532b3a8a235f120",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:152d1b39822ec89ca2c039af",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:28:48",
+        "description": "Кондратюк О.К.",
+        "question_id": "202612233",
+        "question_date": "23.12.2026 12:28:46",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612233",
+          "question_date": "23.12.2026 12:28:46",
+          "event_date": "23.12.2026 12:28:48",
+          "name_event": "Кондратюк О.К.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:6b1794b98f33558e373765f0": {
+      "digest": "f5edbb4abf807776d8b7650b2bd11034c93b766465d69dc12b6a0c3cac0e6147",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:6b1794b98f33558e373765f0",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:34:08",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:34:08",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:9e6b71b8e4c7f3344c7cbcf8": {
+      "digest": "685f5bcddaad1fef4fca2b10ac7651f25ffc249aec34e9bbb37860ee53426487",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:9e6b71b8e4c7f3344c7cbcf8",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:35:02",
+        "description": "Цимбалюк М.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:35:02",
+          "name_event": "Цимбалюк М.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:e8d43c1ffb8335bf13027487": {
+      "digest": "4f6563c0a2286854794151b356147585b33db837277799677bad56f2f44e8d25",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:e8d43c1ffb8335bf13027487",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:38:09",
+        "description": "Федієнко О.П.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:38:09",
+          "name_event": "Федієнко О.П.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:6cd4f3ad70f68bf68260ef29": {
+      "digest": "5801dcb65d3c97559b4560b92e13f01e9ae21344fa96f3e73d6dfb4e2d7bdd2b",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:6cd4f3ad70f68bf68260ef29",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:41:08",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:41:08",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:130bc5fe325fc9570eddf34d": {
+      "digest": "bfe41b8664b3e19535268c5c8d8db7b8de1e8f22655725014c3278df596570a3",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:130bc5fe325fc9570eddf34d",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:41:32",
+        "description": "Микиша Д.С.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:41:32",
+          "name_event": "Микиша Д.С.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:5e03143138f6bee0cfd9c9c2": {
+      "digest": "73fa6150378ae027dd63132855334ab20edc7125eeba75fdf8ffcbd734c674cc",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5e03143138f6bee0cfd9c9c2",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:44:42",
+        "description": "Яценко А.В.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:44:42",
+          "name_event": "Яценко А.В.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:2668d8eb3606f37aa9239796": {
+      "digest": "c82375e40681fc9cc7f58009270cc2209e15ad184c674ecc2a806342e7f7b27c",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:2668d8eb3606f37aa9239796",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:47:45",
+        "description": "Неклюдов В.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:47:45",
+          "name_event": "Неклюдов В.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:5497b10ac3b35322540f5191": {
+      "digest": "13b9600198cd29a77710ca2e326e818df83feeba3c82e96ce706996be93dff1b",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5497b10ac3b35322540f5191",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:50:57",
+        "description": "Герасимов А.В.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:50:57",
+          "name_event": "Герасимов А.В.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:f381dde2ce3c48eb1ea59538": {
+      "digest": "c98d74ad04a9b0dcd98f549390fae8e328de0df7fa4edfc79b11de96940d69ba",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:f381dde2ce3c48eb1ea59538",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:51:15",
+        "description": "Климпуш-Цинцадзе І.О.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:51:15",
+          "name_event": "Климпуш-Цинцадзе І.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:649de557a138b56a691892e8": {
+      "digest": "de27c8f19ea5cc6bfbea03e8b8327bc2abe9d96746042f8f22ce5df859ce867e",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:649de557a138b56a691892e8",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:54:24",
+        "description": "Веніславський Ф.В.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:54:24",
+          "name_event": "Веніславський Ф.В.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:8cf26f3c68058d172a67667b": {
+      "digest": "82af9fd94163c6bde9855351b6c96660104196a7cd9ca9452732eabe8f674e42",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:8cf26f3c68058d172a67667b",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:54:35",
+        "description": "Сушко П.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:54:35",
+          "name_event": "Сушко П.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:59cab31e32687033b1f937ed": {
+      "digest": "c2d3b8455d78b4173a1874bbbb0251f505e5468cd9f2b343d9f1ec4c58937b0c",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:59cab31e32687033b1f937ed",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:57:42",
+        "description": "Клочко А.А.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:57:42",
+          "name_event": "Клочко А.А.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:dba8ffacb14072010130f1ca": {
+      "digest": "18cab9d281a5328db280c70e73d4c5705a594bd3ebafb5e92dc737bdf40adf81",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:dba8ffacb14072010130f1ca",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:57:56",
+        "description": "Васильєв І.С.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:57:56",
+          "name_event": "Васильєв І.С.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:2e5644f2edc6fcd0a46bb26b": {
+      "digest": "d8f5917d85385fea46280e0c7c4ae1a7e0068d344d522f5eb7a7e899f9428be1",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:2e5644f2edc6fcd0a46bb26b",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:01:05",
+        "description": "Слинько Д.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:01:05",
+          "name_event": "Слинько Д.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:42ea4e1fabfc6f2e9ef462f6": {
+      "digest": "49aedd626e34d5ce569e07406217b63ef7b1cf9f548471b3c431621052bbdb7f",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:42ea4e1fabfc6f2e9ef462f6",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:01:15",
+        "description": "Сушко П.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:01:15",
+          "name_event": "Сушко П.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:7da259fccd2545f8917876ac": {
+      "digest": "faeb393d53e9178690081e693a27084319dd3f2922836cf8ec3e2c7222a3a3e7",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:7da259fccd2545f8917876ac",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:04:26",
+        "description": "Неклюдов В.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:04:26",
+          "name_event": "Неклюдов В.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:0a01701510fbb088976f8c58": {
+      "digest": "4ce47471fc4ec6efdd15d3bf1e70cc01a74198fe740e5b68f841a9fbce4f5235",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:0a01701510fbb088976f8c58",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:07:39",
+        "description": "Хлапук М.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:07:39",
+          "name_event": "Хлапук М.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:52705cf3d8ee484c5b6d2c69": {
+      "digest": "4c19e12555e4eed23e806f9c8bbcd2c16ce2fb537fb0e499d93202336eec3262",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:52705cf3d8ee484c5b6d2c69",
+        "kind": "plenary_event",
+        "title": "Результат голосування / розгляду",
+        "occurred_at": "23.12.2026 13:09:10",
+        "description": "Поіменне голосування про пропозицію народного депутата України Хлапука М.М. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 13:08:30",
+        "raw_event_type": "0",
+        "results": [
+          {
+            "voting_result": "0",
+            "for": "21",
+            "against": "0",
+            "abstain": "1",
+            "not_voting": "205",
+            "absent": "165",
+            "presence": "227",
+            "total": "392",
+            "result_by_name_count": "392",
+            "result_by_name_hash": "bd428c724454215f"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 13:08:30",
+          "event_date": "23.12.2026 13:09:10",
+          "name_event": "Поіменне голосування про пропозицію народного депутата України Хлапука М.М. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+          "type_event": "0",
+          "result_summary": [
+            {
+              "voting_result": "0",
+              "for": "21",
+              "against": "0",
+              "abstain": "1",
+              "not_voting": "205",
+              "absent": "165",
+              "presence": "227",
+              "total": "392",
+              "result_by_name_count": "392",
+              "result_by_name_hash": "bd428c724454215f"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:b0e3f3b3ffa78e6b2270f5c2": {
+      "digest": "c596801be6fa2bff779680a2823ed52e694f2e4c079cb42890f5b4c4f9ed3e1c",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:b0e3f3b3ffa78e6b2270f5c2",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:09:34",
+        "description": "Сушко П.М.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 13:08:30",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 13:08:30",
+          "event_date": "23.12.2026 13:09:34",
+          "name_event": "Сушко П.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zal:c59e45b1fcb6258e5d81dbad": {
+      "digest": "7163bc7894224f99d8a91126c3570a8e66a1507472483123812b1d2842670d98",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:c59e45b1fcb6258e5d81dbad",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:10:23",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 13:08:30",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 13:08:30",
+          "event_date": "23.12.2026 13:10:23",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zpr:bill-registration:16343": {
+      "digest": "d651203700d1cd9a7bae6ed44ecb73f9fa3500de0868af1df526033a2dff0ea5",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16343",
+        "kind": "document_registration",
+        "title": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+        "occurred_at": "",
+        "description": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+        "number": "16343",
+        "authors": [],
+        "sponsor": "",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71849",
+        "payload": {
+          "number": "16343",
+          "title": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71849"
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zpr:bill-registration:16342": {
+      "digest": "b936457b016c260bc929b5de2ce7e6b132983a825aac25f904a8af898a399331",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16342",
+        "kind": "document_registration",
+        "title": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+        "occurred_at": "",
+        "description": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+        "number": "16342",
+        "authors": [],
+        "sponsor": "",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71841",
+        "payload": {
+          "number": "16342",
+          "title": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71841"
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zpr:bill-registration:16341": {
+      "digest": "b3dff5a29b7636dc38ae0c76ddc321a6aab4d2ebfae2d0f30441eb487189098a",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16341",
+        "kind": "document_registration",
+        "title": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+        "occurred_at": "",
+        "description": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+        "number": "16341",
+        "authors": [],
+        "sponsor": "",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71835",
+        "payload": {
+          "number": "16341",
+          "title": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71835"
+        }
+      },
+      "last_notified_digest": null
+    },
+    "zpr:bill-registration:16244/П": {
+      "digest": "8eb98a33fd41d65adcd86b86e5bb0edab38f8dba7c0d91a5c577157bb7610543",
+      "first_seen": "2026-12-23T15:55:42+00:00",
+      "last_changed": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16244/П",
+        "kind": "bill_registration",
+        "title": "Проєкт Закону про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки",
+        "occurred_at": "",
+        "description": "16244/П 23.12.2026 Проєкт Постанови про відхилення проекту Закону України про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки Народний депутат України Задорожний А. В.",
+        "number": "16244/П",
+        "authors": [],
+        "sponsor": "Народний депутат України",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71853",
+        "payload": {
+          "number": "16244/П",
+          "title": "Проєкт Закону про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "Народний депутат України",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71853"
+        }
+      },
+      "last_notified_digest": null
     }
   },
   "pending_notifications": [
@@ -11497,6 +12648,1157 @@
         }
       },
       "previous": null
+    },
+    {
+      "notification_id": "zal:62b80a039964989d89a4d745:a487f981bc5850d1",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:62b80a039964989d89a4d745",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:20:26",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:20:26",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:5cb42cdd9c858a90aae699aa:e71d71061e6c809d",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5cb42cdd9c858a90aae699aa",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:22:59",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:22:59",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:cfe56c4b04ec5247be8af475:69d5ca6ec1bc3c4e",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:cfe56c4b04ec5247be8af475",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:25:03",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:25:03",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:5286956563442165f5368fa9:c42e3921d138f35b",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5286956563442165f5368fa9",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:25:13",
+        "description": "Железняк Я.І.",
+        "question_id": "202612231",
+        "question_date": "23.12.2026 12:20:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612231",
+          "question_date": "23.12.2026 12:20:06",
+          "event_date": "23.12.2026 12:25:13",
+          "name_event": "Железняк Я.І.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:cbab6bdfe7adf1c450fe06d9:1eedd06370d4df95",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:cbab6bdfe7adf1c450fe06d9",
+        "kind": "plenary_event",
+        "title": "Результат голосування / розгляду",
+        "occurred_at": "23.12.2026 12:26:44",
+        "description": "Поіменне голосування про пропозицію народного депутата України Железняка Я.І. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 12:26:18",
+        "raw_event_type": "0",
+        "results": [
+          {
+            "voting_result": "0",
+            "for": "36",
+            "against": "0",
+            "abstain": "11",
+            "not_voting": "188",
+            "absent": "157",
+            "presence": "235",
+            "total": "392",
+            "result_by_name_count": "392",
+            "result_by_name_hash": "73122ade6f9761ae"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 12:26:18",
+          "event_date": "23.12.2026 12:26:44",
+          "name_event": "Поіменне голосування про пропозицію народного депутата України Железняка Я.І. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+          "type_event": "0",
+          "result_summary": [
+            {
+              "voting_result": "0",
+              "for": "36",
+              "against": "0",
+              "abstain": "11",
+              "not_voting": "188",
+              "absent": "157",
+              "presence": "235",
+              "total": "392",
+              "result_by_name_count": "392",
+              "result_by_name_hash": "73122ade6f9761ae"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:8d8a9ad100e1610dc7817c5c:f0dc9cd00ff72788",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:8d8a9ad100e1610dc7817c5c",
+        "kind": "plenary_event",
+        "title": "Результат голосування / розгляду",
+        "occurred_at": "23.12.2026 12:28:33",
+        "description": "Поіменне голосування про проєкт Постанови про скасування рішення Верховної Ради України від 9 грудня 2026 року про прийняття в цілому як закону проекту Закону про внесення змін до деяких законів України щодо посилення гарантій здійснення повноважень Національної комісії, що здійснює державне регулювання у сферах енергетики та комунальних послуг (реєстр. № 14282 від 08.12.2025) (№14282-П) - в цілому",
+        "question_id": "202612232",
+        "question_date": "23.12.2026 12:27:40",
+        "raw_event_type": "0",
+        "results": [
+          {
+            "voting_result": "0",
+            "for": "10",
+            "against": "8",
+            "abstain": "43",
+            "not_voting": "175",
+            "absent": "156",
+            "presence": "236",
+            "total": "392",
+            "result_by_name_count": "392",
+            "result_by_name_hash": "689ad0403730d86e"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612232",
+          "question_date": "23.12.2026 12:27:40",
+          "event_date": "23.12.2026 12:28:33",
+          "name_event": "Поіменне голосування про проєкт Постанови про скасування рішення Верховної Ради України від 9 грудня 2026 року про прийняття в цілому як закону проекту Закону про внесення змін до деяких законів України щодо посилення гарантій здійснення повноважень Національної комісії, що здійснює державне регулювання у сферах енергетики та комунальних послуг (реєстр. № 14282 від 08.12.2025) (№14282-П) - в цілому",
+          "type_event": "0",
+          "result_summary": [
+            {
+              "voting_result": "0",
+              "for": "10",
+              "against": "8",
+              "abstain": "43",
+              "not_voting": "175",
+              "absent": "156",
+              "presence": "236",
+              "total": "392",
+              "result_by_name_count": "392",
+              "result_by_name_hash": "689ad0403730d86e"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:152d1b39822ec89ca2c039af:934fcbfe6709bae6",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:152d1b39822ec89ca2c039af",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:28:48",
+        "description": "Кондратюк О.К.",
+        "question_id": "202612233",
+        "question_date": "23.12.2026 12:28:46",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612233",
+          "question_date": "23.12.2026 12:28:46",
+          "event_date": "23.12.2026 12:28:48",
+          "name_event": "Кондратюк О.К.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:6b1794b98f33558e373765f0:f5edbb4abf807776",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:6b1794b98f33558e373765f0",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:34:08",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:34:08",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:9e6b71b8e4c7f3344c7cbcf8:685f5bcddaad1fef",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:9e6b71b8e4c7f3344c7cbcf8",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:35:02",
+        "description": "Цимбалюк М.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:35:02",
+          "name_event": "Цимбалюк М.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:e8d43c1ffb8335bf13027487:4f6563c0a2286854",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:e8d43c1ffb8335bf13027487",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:38:09",
+        "description": "Федієнко О.П.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:38:09",
+          "name_event": "Федієнко О.П.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:6cd4f3ad70f68bf68260ef29:5801dcb65d3c9755",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:6cd4f3ad70f68bf68260ef29",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:41:08",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:41:08",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:130bc5fe325fc9570eddf34d:bfe41b8664b3e195",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:130bc5fe325fc9570eddf34d",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:41:32",
+        "description": "Микиша Д.С.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:41:32",
+          "name_event": "Микиша Д.С.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:5e03143138f6bee0cfd9c9c2:73fa6150378ae027",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5e03143138f6bee0cfd9c9c2",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:44:42",
+        "description": "Яценко А.В.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:44:42",
+          "name_event": "Яценко А.В.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:2668d8eb3606f37aa9239796:c82375e40681fc9c",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:2668d8eb3606f37aa9239796",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:47:45",
+        "description": "Неклюдов В.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:47:45",
+          "name_event": "Неклюдов В.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:5497b10ac3b35322540f5191:13b9600198cd29a7",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:5497b10ac3b35322540f5191",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:50:57",
+        "description": "Герасимов А.В.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:50:57",
+          "name_event": "Герасимов А.В.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:f381dde2ce3c48eb1ea59538:c98d74ad04a9b0dc",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:f381dde2ce3c48eb1ea59538",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:51:15",
+        "description": "Климпуш-Цинцадзе І.О.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:51:15",
+          "name_event": "Климпуш-Цинцадзе І.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:649de557a138b56a691892e8:de27c8f19ea5cc6b",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:649de557a138b56a691892e8",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:54:24",
+        "description": "Веніславський Ф.В.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:54:24",
+          "name_event": "Веніславський Ф.В.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:8cf26f3c68058d172a67667b:82af9fd94163c6bd",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:8cf26f3c68058d172a67667b",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:54:35",
+        "description": "Сушко П.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:54:35",
+          "name_event": "Сушко П.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:59cab31e32687033b1f937ed:c2d3b8455d78b417",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:59cab31e32687033b1f937ed",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:57:42",
+        "description": "Клочко А.А.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:57:42",
+          "name_event": "Клочко А.А.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:dba8ffacb14072010130f1ca:18cab9d281a5328d",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:dba8ffacb14072010130f1ca",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 12:57:56",
+        "description": "Васильєв І.С.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 12:57:56",
+          "name_event": "Васильєв І.С.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:2e5644f2edc6fcd0a46bb26b:d8f5917d85385fea",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:2e5644f2edc6fcd0a46bb26b",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:01:05",
+        "description": "Слинько Д.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:01:05",
+          "name_event": "Слинько Д.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:42ea4e1fabfc6f2e9ef462f6:49aedd626e34d5ce",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:42ea4e1fabfc6f2e9ef462f6",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:01:15",
+        "description": "Сушко П.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:01:15",
+          "name_event": "Сушко П.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:7da259fccd2545f8917876ac:faeb393d53e91786",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:7da259fccd2545f8917876ac",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:04:26",
+        "description": "Неклюдов В.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:04:26",
+          "name_event": "Неклюдов В.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:0a01701510fbb088976f8c58:4ce47471fc4ec6ef",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:0a01701510fbb088976f8c58",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:07:39",
+        "description": "Хлапук М.М.",
+        "question_id": "202612234",
+        "question_date": "23.12.2026 12:34:06",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612234",
+          "question_date": "23.12.2026 12:34:06",
+          "event_date": "23.12.2026 13:07:39",
+          "name_event": "Хлапук М.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:52705cf3d8ee484c5b6d2c69:4c19e12555e4eed2",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:52705cf3d8ee484c5b6d2c69",
+        "kind": "plenary_event",
+        "title": "Результат голосування / розгляду",
+        "occurred_at": "23.12.2026 13:09:10",
+        "description": "Поіменне голосування про пропозицію народного депутата України Хлапука М.М. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 13:08:30",
+        "raw_event_type": "0",
+        "results": [
+          {
+            "voting_result": "0",
+            "for": "21",
+            "against": "0",
+            "abstain": "1",
+            "not_voting": "205",
+            "absent": "165",
+            "presence": "227",
+            "total": "392",
+            "result_by_name_count": "392",
+            "result_by_name_hash": "bd428c724454215f"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 13:08:30",
+          "event_date": "23.12.2026 13:09:10",
+          "name_event": "Поіменне голосування про пропозицію народного депутата України Хлапука М.М. про запрошення на пленарне засідання Верховної Ради України Міністра з відновлення, інфраструктури та транспорту України Калашника М.В.",
+          "type_event": "0",
+          "result_summary": [
+            {
+              "voting_result": "0",
+              "for": "21",
+              "against": "0",
+              "abstain": "1",
+              "not_voting": "205",
+              "absent": "165",
+              "presence": "227",
+              "total": "392",
+              "result_by_name_count": "392",
+              "result_by_name_hash": "bd428c724454215f"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:b0e3f3b3ffa78e6b2270f5c2:c596801be6fa2bff",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:b0e3f3b3ffa78e6b2270f5c2",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:09:34",
+        "description": "Сушко П.М.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 13:08:30",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 13:08:30",
+          "event_date": "23.12.2026 13:09:34",
+          "name_event": "Сушко П.М.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zal:c59e45b1fcb6258e5d81dbad:7163bc7894224f99",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zal:c59e45b1fcb6258e5d81dbad",
+        "kind": "plenary_event",
+        "title": "Подія пленарного засідання",
+        "occurred_at": "23.12.2026 13:10:23",
+        "description": "Стефанчук Р.О.",
+        "question_id": "202612235",
+        "question_date": "23.12.2026 13:08:30",
+        "raw_event_type": "8",
+        "results": [
+          {
+            "result_by_name_count": "0",
+            "result_by_name_hash": "4f53cda18c2baa0c"
+          }
+        ],
+        "source_name": "Хронологія розгляду порядку денного ВРУ, IX скликання",
+        "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json",
+        "payload": {
+          "question_id": "202612235",
+          "question_date": "23.12.2026 13:08:30",
+          "event_date": "23.12.2026 13:10:23",
+          "name_event": "Стефанчук Р.О.",
+          "type_event": "8",
+          "result_summary": [
+            {
+              "result_by_name_count": "0",
+              "result_by_name_hash": "4f53cda18c2baa0c"
+            }
+          ]
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zpr:bill-registration:16343:d651203700d1cd9a",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16343",
+        "kind": "document_registration",
+        "title": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+        "occurred_at": "",
+        "description": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+        "number": "16343",
+        "authors": [],
+        "sponsor": "",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71849",
+        "payload": {
+          "number": "16343",
+          "title": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71849"
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zpr:bill-registration:16342:b936457b016c260b",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16342",
+        "kind": "document_registration",
+        "title": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+        "occurred_at": "",
+        "description": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+        "number": "16342",
+        "authors": [],
+        "sponsor": "",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71841",
+        "payload": {
+          "number": "16342",
+          "title": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71841"
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zpr:bill-registration:16341:b3dff5a29b7636dc",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16341",
+        "kind": "document_registration",
+        "title": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+        "occurred_at": "",
+        "description": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+        "number": "16341",
+        "authors": [],
+        "sponsor": "",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71835",
+        "payload": {
+          "number": "16341",
+          "title": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71835"
+        }
+      },
+      "previous": null
+    },
+    {
+      "notification_id": "zpr:bill-registration:16244/П:8eb98a33fd41d65a",
+      "change_type": "new",
+      "queued_at": "2026-12-23T15:55:42+00:00",
+      "event": {
+        "event_id": "zpr:bill-registration:16244/П",
+        "kind": "bill_registration",
+        "title": "Проєкт Закону про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки",
+        "occurred_at": "",
+        "description": "16244/П 23.12.2026 Проєкт Постанови про відхилення проекту Закону України про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки Народний депутат України Задорожний А. В.",
+        "number": "16244/П",
+        "authors": [],
+        "sponsor": "Народний депутат України",
+        "source_name": "Офіційний реєстр документів ВРУ",
+        "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71853",
+        "payload": {
+          "number": "16244/П",
+          "title": "Проєкт Закону про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки",
+          "registration_date": "",
+          "authors": [],
+          "sponsor": "Народний депутат України",
+          "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71853"
+        }
+      },
+      "previous": null
     }
   ],
   "recent_changes": [
@@ -13060,6 +15362,223 @@
       "event_id": "zpr:bill-registration:14117/П1",
       "title": "Проєкт Закону про внесення змін до Земельного кодексу України щодо використання права земельного сервітуту для військових потреб",
       "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71840"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:62b80a039964989d89a4d745",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:5cb42cdd9c858a90aae699aa",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:cfe56c4b04ec5247be8af475",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:5286956563442165f5368fa9",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:cbab6bdfe7adf1c450fe06d9",
+      "title": "Результат голосування / розгляду",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:8d8a9ad100e1610dc7817c5c",
+      "title": "Результат голосування / розгляду",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:152d1b39822ec89ca2c039af",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:6b1794b98f33558e373765f0",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:9e6b71b8e4c7f3344c7cbcf8",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:e8d43c1ffb8335bf13027487",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:6cd4f3ad70f68bf68260ef29",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:130bc5fe325fc9570eddf34d",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:5e03143138f6bee0cfd9c9c2",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:2668d8eb3606f37aa9239796",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:5497b10ac3b35322540f5191",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:f381dde2ce3c48eb1ea59538",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:649de557a138b56a691892e8",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:8cf26f3c68058d172a67667b",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:59cab31e32687033b1f937ed",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:dba8ffacb14072010130f1ca",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:2e5644f2edc6fcd0a46bb26b",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:42ea4e1fabfc6f2e9ef462f6",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:7da259fccd2545f8917876ac",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:0a01701510fbb088976f8c58",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:52705cf3d8ee484c5b6d2c69",
+      "title": "Результат голосування / розгляду",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:b0e3f3b3ffa78e6b2270f5c2",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zal:c59e45b1fcb6258e5d81dbad",
+      "title": "Подія пленарного засідання",
+      "source_url": "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/23122026.json"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zpr:bill-registration:16343",
+      "title": "16343 23.12.2026 Проєкт Постанови про звільнення Калашника М.В. з посади Міністра з відновлення, інфраструктури та транспорту України Народний депутат України Железняк Я. І. Радіна А. О. Хлапук М. М.",
+      "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71849"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zpr:bill-registration:16342",
+      "title": "16342 23.12.2026 Проєкт Постанови про звільнення з посад членів Національної ради України з питань телебачення і радіомовлення Народний депутат України Потураєв М. Р.",
+      "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71841"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zpr:bill-registration:16341",
+      "title": "16341 23.12.2026 Проєкт Постанови про перегляд рішення Кабінету Міністрів України від 17 грудня 2026 року №1610 щодо обмеження можливостей бронювання працівників критично важливими підприємствами Народний депутат України Соломчук Д. В. Кириченко М. О. Бунін С. В. Колюх В. В. Галушко М. Л. Кучер М. І. Горбенко Р. О. Київець О. В. Бойко Ю. А. Нікітіна М. В. Мейдич О. Л. Ткаченко М. М. Козир С. В. Приходько Б. В. Рєзнікова В. В. Вінтоняк О. В. Павленко Ю. О. Ватрас В. А. Павлюк М. В. Семінський О. В. Мазурашу Г. Г. Грищенко Т. М. Скрипка Т. В. Остапенко А. Д. Богданець А. В. Чернявський С. М. Борзова І. Н. Клочко А. А. Гривко С. Д. Брагар Є. В. Лунченко В. В. Салійчук О. В. Арсенюк О. О. Штепа С. С. Нагаєвський А. С. Шол М. В. Войцехівський В. О.",
+      "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71835"
+    },
+    {
+      "change_type": "new",
+      "observed_at": "2026-12-23T15:55:42+00:00",
+      "event_id": "zpr:bill-registration:16244/П",
+      "title": "Проєкт Закону про внесення зміни до статті 11 Закону України \"Про забезпечення прав і свобод внутрішньо переміщених осіб\" щодо інформування внутрішньо переміщених осіб про місцеві програми підтримки",
+      "source_url": "https://itd.rada.gov.ua/billinfo/Bills/Card/71853"
     }
   ]
 }

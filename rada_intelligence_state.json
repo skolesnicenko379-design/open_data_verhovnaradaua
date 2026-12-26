@@ -41,20 +41,24 @@
     "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/26122026.json": {
       "last_modified": "Mon, 30 Nov 2026 14:49:04 GMT",
       "etag": "\"1574-6617f82d4f800\""
+    },
+    "https://data.rada.gov.ua/ogd/zal/ppz/skl9/json/27122026.json": {
+      "last_modified": "Mon, 30 Nov 2026 14:49:04 GMT",
+      "etag": "\"1574-6617f82d4f800\""
     }
   },
   "source_health": {
     "catalog_zpr": {
       "status": "ok",
-      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-26T19:57:43"
+      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-26T23:57:28"
     },
     "catalog_zal": {
       "status": "ok",
-      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-26T19:57:31"
+      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-26T23:57:14"
     },
     "catalog_mps": {
       "status": "ok",
-      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-26T19:58:16"
+      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-26T23:58:02"
     },
     "plenary_chronology": {
       "status": "ok",

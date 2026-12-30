@@ -62,15 +62,15 @@
   "source_health": {
     "catalog_zpr": {
       "status": "ok",
-      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-30T01:57:52"
+      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2026-12-30T09:57:49"
     },
     "catalog_zal": {
       "status": "ok",
-      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-30T01:57:32"
+      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2026-12-30T09:57:30"
     },
     "catalog_mps": {
       "status": "ok",
-      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-30T01:59:00"
+      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2026-12-30T09:58:26"
     },
     "plenary_chronology": {
       "status": "unavailable",

@@ -70,15 +70,15 @@
   "source_health": {
     "catalog_zpr": {
       "status": "ok",
-      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2027-01-01T14:01:21"
+      "details": "title=Інформація про законопроекти, що зареєстровано у Верховній Раді України; lastBuildDate=2027-01-01T18:58:36"
     },
     "catalog_zal": {
       "status": "ok",
-      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2027-01-01T14:00:28"
+      "details": "title=Інформація про розгляд питань порядку денного Верховної Ради України; lastBuildDate=2027-01-01T18:58:19"
     },
     "catalog_mps": {
       "status": "ok",
-      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2027-01-01T14:03:10"
+      "details": "title=Інформація про народних депутатів України та їх активність; lastBuildDate=2027-01-01T18:59:43"
     },
     "plenary_chronology": {
       "status": "unavailable",
